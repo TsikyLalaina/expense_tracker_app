@@ -1,0 +1,8 @@
+Food
+Coffee
+Transport
+Shopping
+Bills
+Health
+Entertainment
+Misc
